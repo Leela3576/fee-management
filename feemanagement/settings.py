@@ -34,8 +34,7 @@ DEBUG = os.environ.get('DEBUG', 'True') == 'True'
 DEBUG = True
 
 
-ALLOWED_HOSTS = os.environ.get('fee-management-project-3516.onrender.com', 'localhost,127.0.0.1').split(',')
-
+ALLOWED_HOSTS = ['fee-management-project-3516.onrender.com', 'localhost', '127.0.0.1']
 
 # Application definition
 
